@@ -13,4 +13,5 @@ mkdir -p \
   "$workspace_root/.data/openwebui" \
   "$workspace_root/.data/contextforge" \
   "$workspace_root/.nomad" \
-  "$workspace_root/.consul"
+  "$workspace_root/.consul" \
+  "$workspace_root/.vault/data"
