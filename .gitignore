@@ -1,0 +1,11 @@
+.consul/
+.nomad/
+.vault/
+.data/postgres/*
+!.data/postgres/.gitkeep
+.data/openwebui/*
+!.data/openwebui/.gitkeep
+.data/contextforge/*
+!.data/contextforge/.gitkeep
+*.env
+example.nomad
